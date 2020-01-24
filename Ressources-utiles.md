@@ -1,4 +1,4 @@
-# JavaFx 8
+# JavaFx
 
 JavaFX n'étant pas fournis dans l'OpenJDK, voici la commande pour l'installer :
 
